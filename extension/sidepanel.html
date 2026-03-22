@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>RMS CSV Downloader</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h2>📥 RMS CSV ダウンローダー</h2>
+
+    <div class="scenarios-list">
+      <label>シナリオ選択:</label>
+      <select id="scenarioSelect">
+        <!-- config.jsから動的に生成 -->
+      </select>
+    </div>
+
+    <div class="actions">
+      <button id="runScenarioBtn" class="primary-btn">▶ 実行</button>
+      <button id="stopScenarioBtn" class="danger-btn"
+        style="display: none;">■ 停止</button>
+    </div>
+
+    <div id="logArea" style="display: none;">
+      <h3>📋 実行ログ</h3>
+      <div id="logList" style="font-size: 11px; color: #444; background: #fff; border: 1px solid #ddd; border-radius: 4px; padding: 8px; max-height: 200px; overflow-y: auto;"></div>
+    </div>
+
+    <div id="statusMessage" class="status"></div>
+  </div>
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>
